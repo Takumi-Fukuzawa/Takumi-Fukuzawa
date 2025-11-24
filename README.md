@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Takumi Fukuzawa! 👋
+This GitHub account is maintained as a personal space, where I publish projects and assignments created through university lectures.
+
+# Profile
+・👨‍💻Name: Takumi Fukuzawa
+・🌎Location: Oita, Japan
+・🏢Affiliation: Graduate School of Science and Technology, Oita University
+・🔬Laboratory: Human-Computer Interaction Laboratry
+
+
+
 
 <!--
 **Takumi-Fukuzawa/Takumi-Fukuzawa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
